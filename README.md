@@ -87,6 +87,7 @@ Community lists can be useful for finding emerging tools, but inclusion does **n
 - [Awesome MCP Servers — appcypher](https://github.com/appcypher/awesome-mcp-servers) — Large community-curated list of MCP servers.
 - [Awesome MCP — abordage](https://github.com/abordage/awesome-mcp) — Automatically maintained list of MCP servers, clients, frameworks, and related projects.
 - [MCP reference servers](https://github.com/modelcontextprotocol/servers) — Official reference implementations and links to additional MCP resources.
+- [Axorail](https://axorail.com/servers/) — Distinguishes remote MCP endpoint responses from package registry checks and shows dated protocol telemetry, OAuth 2.1 discovery, and tool-schema token footprints.
 
 ## How resources are selected
 
